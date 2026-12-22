@@ -1,0 +1,1 @@
+{"id":"org.maratonaninja.guia","version":"1.0.0","name":"Maratona Ninja","description":"Shippuden em 335 episódios e 47 bônus separados. Só catálogo e resumos em português. Usa as fontes do seu Stremio.","types":["series"],"resources":["catalog",{"name":"meta","types":["series"],"idPrefixes":["maratonaninja"]}],"catalogs":[{"type":"series","id":"ninja","name":"Maratona Ninja"}]}
